@@ -1,0 +1,33 @@
+{
+  "video": "data/PETS09-S2L1/PETS09-S2L1.mp4",
+  "frames": 795,
+  "line_count": 22,
+  "in": 5,
+  "out": 17,
+  "unique_ids_raw": 31,
+  "unique_ids_confirmed": 28,
+  "proc_fps": 9.7,
+  "gt_line_count": 18,
+  "gt_unique_ids": 19,
+  "line_count_error": {
+    "pred": 22,
+    "truth": 18,
+    "abs_err": 4,
+    "pct_err": 22.22222222222222,
+    "accuracy_pct": 77.77777777777779
+  },
+  "mot_metrics": {
+    "mota": 0.8174709562109026,
+    "motp": 0.2312581023955118,
+    "idf1": 0.7617707544106505,
+    "num_switches": 16.0,
+    "num_fragmentations": 83.0,
+    "mostly_tracked": 17.0,
+    "mostly_lost": 0.0,
+    "num_misses": 257.0,
+    "num_false_positives": 544.0,
+    "num_unique_objects": 19.0,
+    "precision": 0.8857862691580937,
+    "recall": 0.9425826630920465
+  }
+}

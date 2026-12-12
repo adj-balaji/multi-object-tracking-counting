@@ -1,0 +1,33 @@
+{
+  "video": "data/TUD-Stadtmitte/TUD-Stadtmitte.mp4",
+  "frames": 179,
+  "line_count": 2,
+  "in": 1,
+  "out": 1,
+  "unique_ids_raw": 18,
+  "unique_ids_confirmed": 14,
+  "proc_fps": 4.5,
+  "gt_line_count": 2,
+  "gt_unique_ids": 10,
+  "line_count_error": {
+    "pred": 2,
+    "truth": 2,
+    "abs_err": 0,
+    "pct_err": 0.0,
+    "accuracy_pct": 100.0
+  },
+  "mot_metrics": {
+    "mota": 0.8053633217993079,
+    "motp": 0.2370633045198202,
+    "idf1": 0.8027459954233409,
+    "num_switches": 10.0,
+    "num_fragmentations": 10.0,
+    "mostly_tracked": 6.0,
+    "mostly_lost": 0.0,
+    "num_misses": 171.0,
+    "num_false_positives": 44.0,
+    "num_unique_objects": 10.0,
+    "precision": 0.9572400388726919,
+    "recall": 0.8520761245674741
+  }
+}

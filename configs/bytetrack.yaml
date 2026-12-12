@@ -1,0 +1,8 @@
+# ByteTrack (Zhang et al., ECCV 2022) as shipped in Ultralytics, tuned for occlusion.
+tracker_type: bytetrack
+track_high_thresh: 0.30   # first-association detections
+track_low_thresh: 0.10    # second-association (low-score) detections: recover occluded people
+new_track_thresh: 0.40    # only start a NEW id from confident detections (fewer false ids)
+track_buffer: 60          # frames a lost track is kept alive -> survives short occlusions
+match_thresh: 0.80
+fuse_score: True

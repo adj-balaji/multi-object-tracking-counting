@@ -1,0 +1,14 @@
+# Install PyTorch first (CUDA build optional, CPU build also works):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+ultralytics>=8.3
+opencv-python
+streamlit>=1.35
+lap
+scipy
+numpy
+pandas
+matplotlib
+imageio-ffmpeg
+motmetrics
+remotezip
+pytest
